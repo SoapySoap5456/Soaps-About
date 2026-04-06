@@ -1,0 +1,40 @@
+img{
+    width: 200px; ;
+    height: 200px; ;
+}
+.About_Soapy {
+    border: 3px solid rgb(100, 2, 165) ; 
+    width: 200px;
+    padding: 5px;
+    margin: 5px;
+}
+.Soapy_Like_And_Dislike {
+    border: 3px solid rgb(153, 0, 255) ; 
+    width: 200px;
+    padding: 5px;
+    margin: 5px;
+}
+.Surprize_Recipe {
+    border: 3px solid rgb(198, 113, 255) ; 
+    width: 200px;
+    padding: 5px;
+    margin: 5px;
+}
+.like {
+    border: 3px solid darkmagenta ; 
+    background-color: rgb(193, 133, 236);
+    padding: 5px;
+    margin: 5px;
+}
+.dont_like {
+    border: 3px solid rgb(88, 0, 139) ; 
+    background-color: rgb(170, 114, 230);
+    padding: 5px;
+    margin: 5px;
+}
+.cookie {
+    border: 3px solid rgb(61, 1, 96) ; 
+    background-color: rgb(208, 168, 251);
+    padding: 5px;
+    margin: 5px;
+}
